@@ -1,0 +1,25 @@
+{
+  "name": "coding-challenges",
+  "version": "1.0.0",
+  "description": "A collection of technical challenges solved in different programming languages.",
+  "main": "index.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/antonbsa/coding-challenges.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/antonbsa/coding-challenges/issues"
+  },
+  "homepage": "https://github.com/antonbsa/coding-challenges#readme",
+  "dependencies": {
+    "jest": "^30.3.0"
+  },
+  "devDependencies": {
+    "@types/jest": "^30.0.0"
+  }
+}
